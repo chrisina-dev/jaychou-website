@@ -37,12 +37,12 @@ function stopAutoPlay() {
 }
 
 nextBtn.addEventListener('click', function () {
-    nextSlide();
+    prevSlide();  // BUG: 这里应该是 nextSlide()，右箭头应该向前走
     startAutoPlay();
 });
 
 prevBtn.addEventListener('click', function () {
-    prevSlide();
+    nextSlide();  // BUG: 这里应该是 prevSlide()，左箭头应该向后走
     startAutoPlay();
 });
 
