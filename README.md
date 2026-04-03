@@ -12,3 +12,5 @@ built as a learning project to experience the classic software development workf
 ## Getting Started
 
 Open `index.html` in your browser to view the website locally.
+
+I am Christina Hi there
